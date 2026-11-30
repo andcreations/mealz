@@ -2,6 +2,7 @@ import * as React from 'react';
 import { useState, useEffect, useRef } from 'react';
 import Modal from 'react-bootstrap/Modal';
 import Form from 'react-bootstrap/Form';
+import { GWUpdatedAt } from '@mealz/backend-gateway-api';
 import { GWNamedMeal } from '@mealz/backend-meals-named-gateway-api';
 
 import { usePatchState, useService } from '../../../hooks';
@@ -41,7 +42,7 @@ interface NamedMealPickerState {
   switchChecked: boolean;
   id?: string;
   name: string;
-  dropdownItems: GWNamedMeal[];
+  dropdownItems: (GWNamedMeal & GWUpdatedAt)[];
   dropdownIndex: number;
 }
 
@@ -49,7 +50,7 @@ export function NamedMealPicker(props: NamedMealPickerProps) {
   const systemService = useService(SystemService);
   const mealsNamedService = useService(MealsNamedService);
 
-  const sortMeals = (namedMeals: GWNamedMeal[]) => {
+  const sortMeals = (namedMeals: (GWNamedMeal & GWUpdatedAt)[]) => {
     return [...namedMeals].sort((a, b) => {
       const nameA = stripDiacritics(a.name.toLowerCase());
       const nameB = stripDiacritics(b.name.toLowerCase());

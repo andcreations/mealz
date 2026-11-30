@@ -30,7 +30,7 @@ import { GWUpdatedAt } from '@mealz/backend-gateway-api';
 @BusListener()
 export class MealsNamedService implements OnBootstrap {
   private loadStatus = LoadStatus.Loading;
-  private namedMeals: GWNamedMeal[] = [];
+  private namedMeals: (GWNamedMeal & GWUpdatedAt)[] = [];
   private pendingLoads: PendingLoad[] = [];
 
   public constructor(
@@ -106,7 +106,7 @@ export class MealsNamedService implements OnBootstrap {
     const readNamedMeals: (GWNamedMeal & GWUpdatedAt)[] = [];
     const startTime = Date.now();
 
-    let lastId: string = undefined;
+    let lastId: string | undefined = undefined;
     const limit = 100;
 
     // read
@@ -152,15 +152,15 @@ export class MealsNamedService implements OnBootstrap {
     return this.loadStatus === LoadStatus.Loaded;
   }
 
-  public getById(id: string): GWNamedMeal {
+  public getById(id: string): GWNamedMeal & GWUpdatedAt {
     return this.namedMeals.find(namedMeal => namedMeal.id === id);
   }
 
-  public getByName(name: string): GWNamedMeal {
+  public getByName(name: string): GWNamedMeal & GWUpdatedAt {
     return this.namedMeals.find(namedMeal => namedMeal.name === name);
   }
 
-  public getAll(): GWNamedMeal[] {
+  public getAll(): (GWNamedMeal & GWUpdatedAt)[] {
     return this.namedMeals;
   }
 
@@ -168,7 +168,7 @@ export class MealsNamedService implements OnBootstrap {
     return this.getByName(name) !== undefined;
   }
 
-  public search(query: string, limit?: number): GWNamedMeal[] {
+  public search(query: string, limit?: number): (GWNamedMeal & GWUpdatedAt)[] {
     if (!this.isLoaded()) {
       logErrorEvent(eventType('named-meals-not-loaded'), {});
       return [];
@@ -189,7 +189,7 @@ export class MealsNamedService implements OnBootstrap {
   }
 
   public async loadById(id: string): Promise<
-    { namedMeal: GWNamedMeal; meal: GWMealWithoutId }
+    { namedMeal: GWNamedMeal & GWUpdatedAt; meal: GWMealWithoutId }
   > {
     const namedMeal = this.getById(id);
     if (!namedMeal) {

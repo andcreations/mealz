@@ -6,10 +6,12 @@ import { GWUpdatedAt } from '@mealz/backend-gateway-api';
 import { GWNamedMeal } from '@mealz/backend-meals-named-gateway-api';
 
 export interface NamedMealPickerDropdownProps {
-  items: GWNamedMeal[];
+  items: (GWNamedMeal & GWUpdatedAt)[];
   selectedIndex?: number;
   onSelect: (index: number) => void;
 }
+
+const MINUTE = 60 * 1000;
 
 export function NamedMealPickerDropdown(props: NamedMealPickerDropdownProps) {
   useEffect(() => {
@@ -27,6 +29,14 @@ export function NamedMealPickerDropdown(props: NamedMealPickerDropdownProps) {
       });
     }
   });
+
+  const updatedAtToAgo = (updatedAt: number) => {
+    let diff = Date.now() - updatedAt;
+    if (diff < MINUTE) {
+      diff = MINUTE;
+    }
+    return format(updatedAt);
+  }
 
   const renderItem = (item: GWNamedMeal & GWUpdatedAt, index: number) => {
     const selected = index === props.selectedIndex;
@@ -46,7 +56,7 @@ export function NamedMealPickerDropdown(props: NamedMealPickerDropdownProps) {
       addInfo(`Shared by ${item.sharedBy.firstName}`);
     }
     if (item.updatedAt) {
-      addInfo(format(item.updatedAt));
+      addInfo(updatedAtToAgo(item.updatedAt));
     }
 
     return (

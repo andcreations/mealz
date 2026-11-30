@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from 'react';
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 import Form from 'react-bootstrap/Form';
+import { GWUpdatedAt } from '@mealz/backend-gateway-api';
 import {
   GWNamedMeal,
   GWShareUser,
@@ -37,7 +38,7 @@ interface ShareNamedMealPickerState {
   focus: Focus;
 
   mealName: string;
-  mealDropdownItems: GWNamedMeal[];
+  mealDropdownItems: (GWNamedMeal & GWUpdatedAt)[];
   mealDropdownIndex: number;
   selectedMeal?: GWNamedMeal;
 
@@ -54,7 +55,7 @@ export function ShareNamedMealPicker(props: ShareNamedMealPickerProps) {
   const mealsNamedShareService = useService(MealsNamedShareService);
   const translate = useTranslations(ShareNamedMealPickerTranslations);
 
-  const sortMeals = (namedMeals: GWNamedMeal[]) => {
+  const sortMeals = (namedMeals: (GWNamedMeal & GWUpdatedAt)[]) => {
     return [...namedMeals].sort((a, b) => {
       const nameA = stripDiacritics(a.name.toLowerCase());
       const nameB = stripDiacritics(b.name.toLowerCase());
@@ -135,7 +136,7 @@ export function ShareNamedMealPicker(props: ShareNamedMealPickerProps) {
       patchState({ focus: Focus.None });
     },
 
-    matchItems: (name: string): GWNamedMeal[] => {
+    matchItems: (name: string): (GWNamedMeal & GWUpdatedAt)[] => {
       if (name.length === 0) {
         return allNamedMeals;
       }
