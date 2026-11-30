@@ -541,7 +541,8 @@ export function IngredientPicker(props: IngredientPickerProps) {
       if (!caloriesPer100) {
         return '';
       }
-      const grams = amount.value() / caloriesPer100 * 100;
+
+      const grams = amount.value() * caloriesPer100 / 100;
       return grams.toFixed(0);
     },
 
