@@ -9,7 +9,7 @@ ingredients:
       calories: 364
       carbs: 76.3
       sugars: 0.3
-      fibre: 2.7
+      fiber: 2.7
       protein: 10.3
       fat:
         total: 1.0
@@ -27,7 +27,7 @@ ingredients:
       calories: 340
       carbs: 72.6
       sugars: 0.4
-      fibre: 10.7
+      fiber: 10.7
       protein: 13.2
       fat:
         total: 2.5
@@ -45,7 +45,7 @@ ingredients:
       calories: 335
       carbs: 76.0
       sugars: 1.0
-      fibre: 15.1
+      fiber: 15.1
       protein: 10.3
       fat:
         total: 1.6
@@ -63,7 +63,7 @@ ingredients:
       calories: 361
       carbs: 76.9
       sugars: 0.6
-      fibre: 7.3
+      fiber: 7.3
       protein: 6.9
       fat:
         total: 3.9
@@ -81,7 +81,7 @@ ingredients:
       calories: 366
       carbs: 80.1
       sugars: 0.1
-      fibre: 2.4
+      fiber: 2.4
       protein: 5.9
       fat:
         total: 1.4
@@ -99,7 +99,7 @@ ingredients:
       calories: 404
       carbs: 65.7
       sugars: 1.0
-      fibre: 9.7
+      fiber: 9.7
       protein: 14.7
       fat:
         total: 9.1
@@ -117,7 +117,7 @@ ingredients:
       calories: 354
       carbs: 74.5
       sugars: 0.8
-      fibre: 10.1
+      fiber: 10.1
       protein: 10.5
       fat:
         total: 2.3
@@ -135,7 +135,7 @@ ingredients:
       calories: 335
       carbs: 70.6
       sugars: 0.9
-      fibre: 10.0
+      fiber: 10.0
       protein: 12.6
       fat:
         total: 3.1
@@ -153,7 +153,7 @@ ingredients:
       calories: 387
       carbs: 57.8
       sugars: 10.9
-      fibre: 10.8
+      fiber: 10.8
       protein: 22.4
       fat:
         total: 6.7
@@ -171,7 +171,7 @@ ingredients:
       calories: 571
       carbs: 21.6
       sugars: 4.4
-      fibre: 10.4
+      fiber: 10.4
       protein: 21.2
       fat:
         total: 50.6
@@ -189,7 +189,7 @@ ingredients:
       calories: 443
       carbs: 60.0
       sugars: 6.4
-      fibre: 38.5
+      fiber: 38.5
       protein: 18.3
       fat:
         total: 13.3

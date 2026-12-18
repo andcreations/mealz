@@ -9,7 +9,7 @@ ingredients:
       calories: 389
       carbs: 66.3
       sugars: 1.0
-      fibre: 11.6
+      fiber: 11.6
       protein: 16.9
       fat:
         total: 6.9
@@ -27,7 +27,7 @@ ingredients:
       calories: 357
       carbs: 84.4
       sugars: 8.2
-      fibre: 3.8
+      fiber: 3.8
       protein: 7.5
       fat:
         total: 4.2
@@ -45,7 +45,7 @@ ingredients:
       calories: 380
       carbs: 85
       sugars: 6
-      fibre: 2
+      fiber: 2
       protein: 6
       fat:
         total: 2
