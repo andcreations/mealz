@@ -1,4 +1,9 @@
-import { Goal, CaloriesGoalFactor, CalculatedMacros, MacrosGoalFactors } from './types';
+import { 
+  Goal,
+  CaloriesGoalFactor,
+  CalculatedMacros,
+  MacrosGoalFactors,
+} from './types';
 import { CaloriesPerMacros } from './CaloriesPerMacros';
 
 export class Macros {

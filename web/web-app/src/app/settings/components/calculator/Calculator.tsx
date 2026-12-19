@@ -369,6 +369,7 @@ export function Calculator(props: CalculatorProps) {
       };
       return [
         item(Goal.LoseWeight),
+        item(Goal.LoseWeightMoreProtein),
         item(Goal.StayFit),
         item(Goal.BuildBody),
       ];
@@ -675,7 +676,9 @@ export function Calculator(props: CalculatorProps) {
                 }
                 <div>·</div>
                 { summary.renderEntry(
-                    translate(summary.diffTranslateKey(calculator.caloriesDiff())),
+                    translate(summary.diffTranslateKey(
+                      calculator.caloriesDiff()),
+                    ),
                     truncateNumber(calculator.caloriesDiffAbs()),
                   )
                 }
@@ -683,6 +686,7 @@ export function Calculator(props: CalculatorProps) {
               <MacrosSummary
                 macrosSummary={calculator.calculate().macros}
                 details={calculator.summaryDetails()}
+                hideFiber={true}
               />
             </>
           }

@@ -19,10 +19,11 @@ export interface MacrosSummaryProps {
   macrosSummary: GWMacros;
   goals?: GWMealDailyPlanGoals;
   details?: MacrosSummaryDetails;
+  hideFiber?: boolean;
 }
 
 export function MacrosSummary(props: MacrosSummaryProps) {
-  const { macrosSummary, goals, details } = props;
+  const { macrosSummary, goals, details, hideFiber = false } = props;
   console.log('macrosSummary.fiber',  macrosSummary.fiber);
 
 
@@ -61,7 +62,7 @@ export function MacrosSummary(props: MacrosSummaryProps) {
         unit='g'
         details={details?.fat}
       />
-      { macrosSummary.fiber != null &&
+      { macrosSummary.fiber != null && !hideFiber &&
         <MacrosSummaryBox
           type={MacrosSummaryBoxType.Fiber}
           amount={macrosSummary.fiber}

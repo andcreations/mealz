@@ -37,6 +37,7 @@ export const CalculatorTranslations: Translations = {
   'goal-value-not-picked': 'Tap to pick',
 
   'goal-lose-weight-name': 'Lose weight',
+  'goal-lose-weight-more-protein-name': 'Lose weight (more protein)',
   'goal-stay-fit-name': 'Stay fit',
   'goal-build-body-name': 'Build body',
 
