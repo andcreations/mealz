@@ -160,6 +160,16 @@ function convertToJson(
         unit: GWFactUnit.Grams,
         amount: per100(facts.sugars),
       },
+      ...(facts.fiber
+        ? [
+          {
+            id: GWFactId.Fiber,
+            unit: GWFactUnit.Grams,
+            amount: per100(facts.fiber),
+          }
+        ]
+        : []
+      ),
       {
         id: GWFactId.Protein,
         unit: GWFactUnit.Grams,

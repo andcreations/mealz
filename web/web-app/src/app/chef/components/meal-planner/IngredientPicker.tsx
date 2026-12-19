@@ -442,6 +442,7 @@ export function IngredientPicker(props: IngredientPickerProps) {
       const carbs = adHoc.carbsPer100;
       const protein = adHoc.proteinPer100;
       const fat = adHoc.fatPer100;
+      const fiber = adHoc.fiberPer100;
 
       return (
         <div className='mealz-ingredient-picker-ad-hoc-details'>
@@ -478,6 +479,16 @@ export function IngredientPicker(props: IngredientPickerProps) {
               </div>
               <div className='mealz-color-fat'>
                 { formatAmount(fat) } g
+              </div>
+            </>
+          }
+          { fiber > 0 &&
+            <>
+              <div className='mealz-ingredient-picker-details-separator'>
+                ·
+              </div>
+              <div className='mealz-color-fiber'>
+                { formatAmount(fiber) } g
               </div>
             </>
           }

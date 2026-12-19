@@ -82,6 +82,7 @@ export class MealsLogService {
       carbs: 0,
       protein: 0,
       fat: 0,
+      fiber: 0,
     };
     for (const meal of meals) {
       const mealAmounts = this.gwMealCalculator.calculateMacros(meal.meal);
@@ -89,6 +90,9 @@ export class MealsLogService {
       summary.carbs += truncateNumber(mealAmounts.carbs);
       summary.protein += truncateNumber(mealAmounts.protein);
       summary.fat += truncateNumber(mealAmounts.fat);
+      if (mealAmounts.fiber != null) {
+        summary.fiber += truncateNumber(mealAmounts.fiber);
+      }
     }
     return summary;
   }

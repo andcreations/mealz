@@ -36,6 +36,12 @@ export function getFatPer100(
   return getFact(ingredient, GWFactId.TotalFat)?.amount;
 }
 
+export function getFiberPer100(
+  ingredient: GWIngredient,
+): number | undefined {
+  return getFact(ingredient, GWFactId.Fiber)?.amount;
+}
+
 export function getFacts(ingredient: GWIngredient): IngredientFacts {
   const amount = (factId: GWFactId) => {
     return getFact(ingredient, factId)?.amount;
@@ -44,6 +50,7 @@ export function getFacts(ingredient: GWIngredient): IngredientFacts {
     calories: amount(GWFactId.Calories),
     carbs: amount(GWFactId.Carbs),
     sugars: amount(GWFactId.Sugars),
+    fiber: amount(GWFactId.Fiber),
     protein: amount(GWFactId.Protein),
     totalFat: amount(GWFactId.TotalFat),
     saturatedFat: amount(GWFactId.SaturatedFat),

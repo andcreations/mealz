@@ -23,6 +23,8 @@ export interface MacrosSummaryProps {
 
 export function MacrosSummary(props: MacrosSummaryProps) {
   const { macrosSummary, goals, details } = props;
+  console.log('macrosSummary.fiber',  macrosSummary.fiber);
+
 
   const className = classNames('mealz-macros-summary', props.className);
   return (
@@ -59,6 +61,13 @@ export function MacrosSummary(props: MacrosSummaryProps) {
         unit='g'
         details={details?.fat}
       />
+      { macrosSummary.fiber != null &&
+        <MacrosSummaryBox
+          type={MacrosSummaryBoxType.Fiber}
+          amount={macrosSummary.fiber}
+          unit='g'
+        />
+      }
     </div>
   );
 }

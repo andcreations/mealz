@@ -68,6 +68,11 @@
   white-space: nowrap;
 }
 
+.mealz-ingredients-dropdown-ingredient-details-fiber {
+  color: $mealz-theme-color-fiber;
+  white-space: nowrap;
+}
+
 .mealz-ingredients-dropdown-ingredient-details-brand {
   @include mealz-ellipsis();
   max-width: 100%;

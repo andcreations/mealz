@@ -5,5 +5,6 @@ export const MacrosSummaryBoxTranslations: Translations = {
   'carbs': 'Carbs',
   'protein': 'Protein',
   'fat': 'Fat',
+  'fiber': 'Fiber',
   'goal': 'goal',
 }

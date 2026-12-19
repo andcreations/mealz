@@ -3,4 +3,5 @@ export interface GWMacros {
   carbs: number;
   protein: number;
   fat: number;
+  fiber: number;
 }

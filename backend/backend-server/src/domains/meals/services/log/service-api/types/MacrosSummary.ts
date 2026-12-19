@@ -3,4 +3,5 @@ export class MacrosSummary {
   public carbs: number;
   public protein: number;
   public fat: number;
+  public fiber: number;
 }

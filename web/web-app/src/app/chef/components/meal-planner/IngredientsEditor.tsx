@@ -194,7 +194,12 @@ export function IngredientsEditor(props: IngredientsEditorProps) {
 
     const hasCalories = calories > 0;
     const hasMacros = (
-      macros && (macros.carbs > 0 || macros.protein > 0 || macros.fat > 0)
+      macros && (
+        macros.carbs > 0 ||
+        macros.protein > 0 ||
+        macros.fat > 0 ||
+        macros.fiber > 0
+      )
     );
 
     const nameClassNames = classNames(
@@ -250,6 +255,18 @@ export function IngredientsEditor(props: IngredientsEditorProps) {
                 </span>
                 <span className='mealz-ingredients-editor-name-details-fat'>
                   { macros.fat.toFixed(0) } g
+                </span>
+              </>
+            }
+            { macros?.fiber > 0 &&
+              <>
+                <span
+                  className='mealz-ingredients-editor-name-details-separator'
+                >
+                  ·
+                </span>
+                <span className='mealz-ingredients-editor-name-details-fiber'>
+                  { macros.fiber.toFixed(0) } g
                 </span>
               </>
             }

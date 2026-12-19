@@ -27,6 +27,7 @@ export class GWMealMapper {
       carbsPer100: adHocIngredient.carbsPer100,
       proteinPer100: adHocIngredient.proteinPer100,
       fatPer100: adHocIngredient.fatPer100,
+      fiberPer100: adHocIngredient.fiberPer100,
     };
   }
 
@@ -59,7 +60,7 @@ export class GWMealMapper {
 
   private toAdHocIngredient(
     gwAdHocIngredient?: GWAdHocIngredient,
-  ): AdHocIngredient {
+  ): AdHocIngredient | undefined {
     if (!gwAdHocIngredient) {
       return;
     }
@@ -69,6 +70,7 @@ export class GWMealMapper {
       carbsPer100: gwAdHocIngredient.carbsPer100,
       proteinPer100: gwAdHocIngredient.proteinPer100,
       fatPer100: gwAdHocIngredient.fatPer100,
+      fiberPer100: gwAdHocIngredient.fiberPer100,
     }
   }
 

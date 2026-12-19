@@ -36,6 +36,7 @@ export class MealMapper {
           carbsPer100: gwAdHocIngredient.carbsPer100,
           proteinPer100: gwAdHocIngredient.proteinPer100,
           fatPer100: gwAdHocIngredient.fatPer100,
+          fiberPer100: gwAdHocIngredient.fiberPer100,
         }
       : undefined;
 
@@ -83,6 +84,7 @@ export class MealMapper {
         carbsPer100: adHocIngredient.carbsPer100,
         proteinPer100: adHocIngredient.proteinPer100,
         fatPer100: adHocIngredient.fatPer100,
+        fiberPer100: adHocIngredient.fiberPer100,
        }
      : undefined;
 

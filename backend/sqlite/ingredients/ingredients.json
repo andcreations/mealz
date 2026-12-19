@@ -73,6 +73,11 @@
         "amount": 4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 11
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 21
@@ -121,6 +126,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 4.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10.4
       },
       {
         "id": "protein",
@@ -223,6 +233,11 @@
         "amount": 4.4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 12.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 21.2
@@ -323,6 +338,11 @@
         "amount": 10.44
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.42
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.27
@@ -374,6 +394,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.24
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2
       },
       {
         "id": "protein",
@@ -429,6 +454,11 @@
         "amount": 1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5.67
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.92
@@ -482,6 +512,11 @@
         "amount": 1.33
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.4
@@ -533,6 +568,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.65
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.72
       },
       {
         "id": "protein",
@@ -638,6 +678,11 @@
         "amount": 2
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 9
@@ -686,6 +731,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 11.86
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.63
       },
       {
         "id": "protein",
@@ -741,6 +791,11 @@
         "amount": 0.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10.1
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 10.5
@@ -789,6 +844,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3
       },
       {
         "id": "protein",
@@ -841,6 +901,11 @@
         "amount": 0.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 16
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 9.9
@@ -889,6 +954,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.6
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 7
       },
       {
         "id": "protein",
@@ -1044,6 +1114,11 @@
         "amount": 8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.7
@@ -1147,6 +1222,11 @@
         "amount": 10
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.7
@@ -1198,6 +1278,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.9
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.8
       },
       {
         "id": "protein",
@@ -1253,6 +1338,11 @@
         "amount": 0.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.9
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 5.3
@@ -1301,6 +1391,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2.3
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 7.5
       },
       {
         "id": "protein",
@@ -1403,6 +1498,11 @@
         "amount": 1.4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.4
@@ -1456,6 +1556,11 @@
         "amount": 5
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 12
@@ -1504,6 +1609,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.8
       },
       {
         "id": "protein",
@@ -1556,6 +1666,11 @@
         "amount": 0
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 7.54
@@ -1604,6 +1719,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.73
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.62
       },
       {
         "id": "protein",
@@ -1659,6 +1779,11 @@
         "amount": 0.9
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 12.6
@@ -1707,6 +1832,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
       },
       {
         "id": "protein",
@@ -1759,6 +1889,11 @@
         "amount": 0
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 11.1
@@ -1807,6 +1942,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5
       },
       {
         "id": "protein",
@@ -1859,6 +1999,11 @@
         "amount": 0.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 3.1
@@ -1907,6 +2052,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 12.5
       },
       {
         "id": "protein",
@@ -2059,6 +2209,11 @@
         "amount": 2.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.87
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.33
@@ -2162,6 +2317,11 @@
         "amount": 0.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 6.3
@@ -2208,6 +2368,11 @@
       },
       {
         "id": "sugars",
+        "unit": "g",
+        "amount": 1.5
+      },
+      {
+        "id": "fiber",
         "unit": "g",
         "amount": 1.5
       },
@@ -2262,6 +2427,11 @@
         "amount": 1.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 6.9
@@ -2312,6 +2482,11 @@
         "amount": 3.5
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 4.3
@@ -2360,6 +2535,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.3
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.4
       },
       {
         "id": "protein",
@@ -2460,6 +2640,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 4.5
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
       },
       {
         "id": "protein",
@@ -2612,6 +2797,11 @@
         "amount": 3.48
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.04
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.87
@@ -2663,6 +2853,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 5.9
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.3
       },
       {
         "id": "protein",
@@ -2765,6 +2960,11 @@
         "amount": 2.09
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.91
@@ -2816,6 +3016,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.25
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.5
       },
       {
         "id": "protein",
@@ -2921,6 +3126,11 @@
         "amount": 10.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 8.1
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.4
@@ -2969,6 +3179,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.8
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 34.4
       },
       {
         "id": "protein",
@@ -3321,6 +3536,11 @@
         "amount": 10.9
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10.8
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 22.4
@@ -3369,6 +3589,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 3
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 14
       },
       {
         "id": "protein",
@@ -3421,6 +3646,11 @@
         "amount": 1.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 9
@@ -3471,6 +3701,11 @@
         "amount": 1.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 33.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 19.6
@@ -3519,6 +3754,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 6.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 38.5
       },
       {
         "id": "protein",
@@ -3721,6 +3961,11 @@
         "amount": 4.56
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.43
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 3.4
@@ -3774,6 +4019,11 @@
         "amount": 8.2
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.8
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 7.5
@@ -3822,6 +4072,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.6
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 7.3
       },
       {
         "id": "protein",
@@ -3874,6 +4129,11 @@
         "amount": 3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 12
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8
@@ -3922,6 +4182,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.8
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.3
       },
       {
         "id": "protein",
@@ -4183,6 +4448,11 @@
         "amount": 0.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 3.8
@@ -4233,6 +4503,11 @@
         "amount": 0.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 3.8
@@ -4281,6 +4556,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.69
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.5
       },
       {
         "id": "protein",
@@ -4336,6 +4616,11 @@
         "amount": 53.4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 7.3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 3.4
@@ -4384,6 +4669,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 63.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 8
       },
       {
         "id": "protein",
@@ -4592,6 +4882,11 @@
         "amount": 3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 13
@@ -4690,6 +4985,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 3.18
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.51
       },
       {
         "id": "protein",
@@ -4793,6 +5093,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.21
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 7.5
       },
       {
         "id": "protein",
@@ -4948,6 +5253,11 @@
         "amount": 3.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8
@@ -4996,6 +5306,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.5
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.2
       },
       {
         "id": "protein",
@@ -5098,6 +5413,11 @@
         "amount": 0.9
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 4.37
@@ -5146,6 +5466,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.1
       },
       {
         "id": "protein",
@@ -5454,6 +5779,11 @@
         "amount": 6.89
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.6
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.77
@@ -5505,6 +5835,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 15.51
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.82
       },
       {
         "id": "protein",
@@ -5610,6 +5945,11 @@
         "amount": 3.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.92
@@ -5661,6 +6001,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 5.94
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5.5
       },
       {
         "id": "protein",
@@ -5969,6 +6314,11 @@
         "amount": 4.3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 9.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 15
@@ -6172,6 +6522,11 @@
         "amount": 82.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.3
@@ -6222,6 +6577,11 @@
         "amount": 0.3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8
@@ -6270,6 +6630,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 48
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1
       },
       {
         "id": "protein",
@@ -6422,6 +6787,11 @@
         "amount": 22
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.3
@@ -6470,6 +6840,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3
       },
       {
         "id": "protein",
@@ -6525,6 +6900,11 @@
         "amount": 0
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0
@@ -6573,6 +6953,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.5
       },
       {
         "id": "protein",
@@ -6778,6 +7163,11 @@
         "amount": 2.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.97
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.81
@@ -6829,6 +7219,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2.5
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.86
       },
       {
         "id": "protein",
@@ -6884,6 +7279,11 @@
         "amount": 3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 24
@@ -6932,6 +7332,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.17
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.13
       },
       {
         "id": "protein",
@@ -6987,6 +7392,11 @@
         "amount": 1.64
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.84
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.75
@@ -7038,6 +7448,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.6
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 27.3
       },
       {
         "id": "protein",
@@ -7140,6 +7555,11 @@
         "amount": 4.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 8.6
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 7.9
@@ -7238,6 +7658,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 13.69
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.61
       },
       {
         "id": "protein",
@@ -7441,6 +7866,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 7.91
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.9
       },
       {
         "id": "protein",
@@ -7747,6 +8177,11 @@
         "amount": 6.2
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 12.8
@@ -7847,6 +8282,11 @@
         "amount": 6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 11
@@ -7897,6 +8337,11 @@
         "amount": 3.7
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8.7
@@ -7945,6 +8390,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1
       },
       {
         "id": "protein",
@@ -7998,6 +8448,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4
       },
       {
         "id": "protein",
@@ -8100,6 +8555,11 @@
         "amount": 3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 9
@@ -8148,6 +8608,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 7.69
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.73
       },
       {
         "id": "protein",
@@ -8203,6 +8668,11 @@
         "amount": 3.2
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.8
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1
@@ -8251,6 +8721,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 11.6
       },
       {
         "id": "protein",
@@ -8303,6 +8778,11 @@
         "amount": 1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 9.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 14.7
@@ -8351,6 +8831,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2.38
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.5
       },
       {
         "id": "protein",
@@ -8456,6 +8941,11 @@
         "amount": 4.68
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.38
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.38
@@ -8507,6 +8997,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 8.57
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.21
       },
       {
         "id": "protein",
@@ -8612,6 +9107,11 @@
         "amount": 7.59
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.72
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.48
@@ -8713,6 +9213,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 4.1
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.5
       },
       {
         "id": "protein",
@@ -8818,6 +9323,11 @@
         "amount": 8.57
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.49
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.91
@@ -8869,6 +9379,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6
       },
       {
         "id": "protein",
@@ -9024,6 +9539,11 @@
         "amount": 4.7
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 8.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 25.8
@@ -9072,6 +9592,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.55
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.09
       },
       {
         "id": "protein",
@@ -9125,6 +9650,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 9.6
       },
       {
         "id": "protein",
@@ -9277,6 +9807,11 @@
         "amount": 1.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.3
@@ -9377,6 +9912,11 @@
         "amount": 3.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 13.7
@@ -9425,6 +9965,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.76
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.45
       },
       {
         "id": "protein",
@@ -9480,6 +10025,11 @@
         "amount": 8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 21
@@ -9528,6 +10078,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 7.7
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10.3
       },
       {
         "id": "protein",
@@ -9580,6 +10135,11 @@
         "amount": 1.7
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 9
@@ -9628,6 +10188,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 9.85
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.36
       },
       {
         "id": "protein",
@@ -9733,6 +10298,11 @@
         "amount": 13.83
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4.01
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 1.67
@@ -9784,6 +10354,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2.99
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 19.5
       },
       {
         "id": "protein",
@@ -9986,6 +10561,11 @@
         "amount": 1.16
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.49
@@ -10140,6 +10720,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 3
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10
       },
       {
         "id": "protein",
@@ -10348,6 +10933,11 @@
         "amount": 6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8
@@ -10396,6 +10986,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2.08
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.1
       },
       {
         "id": "protein",
@@ -10449,6 +11044,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6
       },
       {
         "id": "protein",
@@ -10551,6 +11151,11 @@
         "amount": 0
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 11.9
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 24
@@ -10599,6 +11204,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.9
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.6
       },
       {
         "id": "protein",
@@ -10654,6 +11264,11 @@
         "amount": 59.2
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 3.1
@@ -10702,6 +11317,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 4.4
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.5
       },
       {
         "id": "protein",
@@ -10757,6 +11377,11 @@
         "amount": 4.39
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.23
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.88
@@ -10810,6 +11435,11 @@
         "amount": 0.9
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 7.5
@@ -10858,6 +11488,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 6
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2
       },
       {
         "id": "protein",
@@ -10910,6 +11545,11 @@
         "amount": 0.1
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 5.9
@@ -10956,6 +11596,11 @@
       },
       {
         "id": "sugars",
+        "unit": "g",
+        "amount": 2
+      },
+      {
+        "id": "fiber",
         "unit": "g",
         "amount": 2
       },
@@ -11060,6 +11705,11 @@
         "amount": 5
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5.8
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8.5
@@ -11108,6 +11758,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 15.1
       },
       {
         "id": "protein",
@@ -11310,6 +11965,11 @@
         "amount": 1.8
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.9
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.9
@@ -11408,6 +12068,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.3
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 11.8
       },
       {
         "id": "protein",
@@ -11710,6 +12375,11 @@
         "amount": 2
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 9
@@ -11756,6 +12426,11 @@
       },
       {
         "id": "sugars",
+        "unit": "g",
+        "amount": 0.6
+      },
+      {
+        "id": "fiber",
         "unit": "g",
         "amount": 0.6
       },
@@ -11810,6 +12485,11 @@
         "amount": 0.4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.8
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8.1
@@ -11860,6 +12540,11 @@
         "amount": 4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 10.5
@@ -11908,6 +12593,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.44
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.39
       },
       {
         "id": "protein",
@@ -11963,6 +12653,11 @@
         "amount": 3.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8
@@ -12011,6 +12706,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 4.89
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2
       },
       {
         "id": "protein",
@@ -12169,6 +12869,11 @@
         "amount": 2.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 8.6
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 20.8
@@ -12217,6 +12922,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 13
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.1
       },
       {
         "id": "protein",
@@ -12272,6 +12982,11 @@
         "amount": 6.49
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 3.33
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.02
@@ -12325,6 +13040,11 @@
         "amount": 0.5
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 9
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 17
@@ -12373,6 +13093,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0.7
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 5.4
       },
       {
         "id": "protein",
@@ -12425,6 +13150,11 @@
         "amount": 0.3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.3
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 8.1
@@ -12473,6 +13203,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 2.6
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.22
       },
       {
         "id": "protein",
@@ -12528,6 +13263,11 @@
         "amount": 12.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 4.1
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 4.3
@@ -12579,6 +13319,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 3.6
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
       },
       {
         "id": "protein",
@@ -12931,6 +13676,11 @@
         "amount": 3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 0.7
@@ -13087,6 +13837,11 @@
         "amount": 2.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 15.2
@@ -13135,6 +13890,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 6.29
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.38
       },
       {
         "id": "protein",
@@ -13190,6 +13950,11 @@
         "amount": 0.3
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 10.3
@@ -13238,6 +14003,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 5
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 2.7
       },
       {
         "id": "protein",
@@ -13290,6 +14060,11 @@
         "amount": 0.05
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 0.4
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 2.7
@@ -13338,6 +14113,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 0
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1.3
       },
       {
         "id": "protein",
@@ -13390,6 +14170,11 @@
         "amount": 5.6
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 6.5
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 12
@@ -13436,6 +14221,11 @@
       },
       {
         "id": "sugars",
+        "unit": "g",
+        "amount": 6
+      },
+      {
+        "id": "fiber",
         "unit": "g",
         "amount": 6
       },
@@ -13490,6 +14280,11 @@
         "amount": 0.4
       },
       {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10.7
+      },
+      {
         "id": "protein",
         "unit": "g",
         "amount": 13.2
@@ -13538,6 +14333,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 3
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 10
       },
       {
         "id": "protein",
@@ -13638,6 +14438,11 @@
         "id": "sugars",
         "unit": "g",
         "amount": 1.7
+      },
+      {
+        "id": "fiber",
+        "unit": "g",
+        "amount": 1
       },
       {
         "id": "protein",

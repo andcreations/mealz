@@ -21,4 +21,9 @@ export class GWMacrosImpl implements GWMacros {
     description: 'Number of fat in the meal log',
   })
   fat: number;
+
+  @ApiProperty({
+    description: 'Number of fiber in the meal log',
+  })
+  fiber: number;
 }

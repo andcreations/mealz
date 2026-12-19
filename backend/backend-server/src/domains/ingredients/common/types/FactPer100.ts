@@ -2,6 +2,7 @@ export enum FactId {
   Calories = 'calories',
   Carbs = 'carbs',
   Sugars = 'sugars',
+  Fiber = 'fiber',
   Protein = 'protein',
   TotalFat = 'total_fat',
   SaturatedFat = 'saturated_fat',

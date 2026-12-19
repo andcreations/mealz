@@ -59,6 +59,8 @@ export class GWIngredientMapper {
         return GWFactId.Sugars;
       case FactId.Protein:
         return GWFactId.Protein;
+      case FactId.Fiber:
+        return GWFactId.Fiber;
       case FactId.TotalFat:
         return GWFactId.TotalFat;
       case FactId.SaturatedFat:
@@ -154,6 +156,8 @@ export class GWIngredientMapper {
         return FactId.Carbs;
       case GWFactId.Sugars:
         return FactId.Sugars;
+      case GWFactId.Fiber:
+        return FactId.Fiber;
       case GWFactId.Protein:
         return FactId.Protein;
       case GWFactId.TotalFat:

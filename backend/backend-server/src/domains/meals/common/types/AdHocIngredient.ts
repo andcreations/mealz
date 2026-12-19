@@ -13,4 +13,7 @@ export class AdHocIngredient {
 
   // Protein per 100 grams/milliliters
   public proteinPer100?: number;
+
+  // Fiber per 100 grams/milliliters
+  public fiberPer100?: number;
 }

@@ -52,11 +52,11 @@ export class YamlFacts {
   sugars: number;
 
   @IsNumber()
-  protein: number;
-
   @IsOptional()
+  fiber?: number;
+
   @IsNumber()
-  fibre?: number;
+  protein: number;
 
   @IsDefined()
   @ValidateNested()

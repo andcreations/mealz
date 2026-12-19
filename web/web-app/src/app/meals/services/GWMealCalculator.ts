@@ -53,6 +53,7 @@ export class GWMealCalculator {
       carbs: summary.total.carbs,
       protein: summary.total.protein,
       fat: summary.total.totalFat,
+      fiber: summary.total.fiber,
     }
   }
 }

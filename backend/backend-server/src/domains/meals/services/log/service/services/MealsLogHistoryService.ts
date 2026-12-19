@@ -53,12 +53,14 @@ export class MealsLogHistoryService {
       carbs: 0,
       protein: 0,
       fat: 0,
+      fiber: 0,
     };
     const MacrosSummaryToFactIds: Record<keyof MacrosSummary, FactId> = {
       'calories': FactId.Calories,
       'carbs': FactId.Carbs,
       'protein': FactId.Protein,
       'fat': FactId.TotalFat,
+      'fiber': FactId.Fiber,
     };
 
   // calculate summary

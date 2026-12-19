@@ -84,7 +84,7 @@ export class MealsLogGWService {
       fromDate: gwParams.fromDate,
       toDate: gwParams.toDate,
     };
-    const { summary} = await this.mealsLogTransporter.summarizeMacrosV1(
+    const { summary } = await this.mealsLogTransporter.summarizeMacrosV1(
       request,
       context,
     );
@@ -94,6 +94,7 @@ export class MealsLogGWService {
         carbs: roundToTwoDecimals(summary.carbs),
         protein: roundToTwoDecimals(summary.protein),
         fat: roundToTwoDecimals(summary.fat),
+        fiber: roundToTwoDecimals(summary.fiber),
       },
     };
   }

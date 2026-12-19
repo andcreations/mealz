@@ -5,5 +5,6 @@ export const MealLogTranslations: Translations = {
   'carbs': 'Carbs',
   'protein': 'Protein',
   'fat': 'Fat',
+  'fiber': 'Fiber',
   'not-yet-logged': 'Not yet logged',
 }

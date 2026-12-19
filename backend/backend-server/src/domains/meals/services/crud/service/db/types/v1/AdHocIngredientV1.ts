@@ -13,4 +13,7 @@ export class AdHocIngredientV1 {
 
   // Fat per 100 grams/milliliters
   fatPer100?: number;
+
+  // Fiber per 100 grams/milliliters
+  fiberPer100?: number;
 }

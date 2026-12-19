@@ -51,7 +51,6 @@ export function DatePicker(props: DatePickerProps) {
   const parseIntOrUndefined = (
     value: string,
   ): number | undefined => {
-    console.log(`value '${value}'`);
     if (value.trim().length === 0) {
       return undefined;
     }

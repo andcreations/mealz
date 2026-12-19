@@ -31,6 +31,7 @@ const APPLE: GWIngredient = {
     factKcal(GWFactId.Calories, 100),
     factGrams(GWFactId.Carbs, 15),
     factGrams(GWFactId.Sugars, 10),
+    factGrams(GWFactId.Fiber, 2),
     factGrams(GWFactId.Protein, 4),
     factGrams(GWFactId.TotalFat, 6),
     factGrams(GWFactId.SaturatedFat, 4),
@@ -49,6 +50,7 @@ const ROLLED_OATS: GWIngredient = {
     factKcal(GWFactId.Calories, 200),
     factGrams(GWFactId.Carbs, 12),
     factGrams(GWFactId.Sugars, 8),
+    factGrams(GWFactId.Fiber, 10),
     factGrams(GWFactId.Protein, 16),
     factGrams(GWFactId.TotalFat, 8),
     factGrams(GWFactId.SaturatedFat, 6),
@@ -71,6 +73,7 @@ const PROTEIN_BAR: AdHocIngredient = {
   carbsPer100: 10,
   proteinPer100: 20,
   fatPer100: 5,
+  fiberPer100: 5,
 };
 const PEANUT_BUTTER: AdHocIngredient = {
   name: 'Peanut butter',
@@ -78,6 +81,7 @@ const PEANUT_BUTTER: AdHocIngredient = {
   carbsPer100: 30,
   proteinPer100: 20,
   fatPer100: 40,
+  fiberPer100: 6,
 };
 
 const fullIngredient = (
@@ -408,6 +412,7 @@ describe('MealCalculator.summarize', () => {
           calories: 0,
           carbs: 0,
           sugars: 0,
+          fiber: 0,
           protein: 0,
           totalFat: 0,
           saturatedFat: 0,
@@ -431,6 +436,7 @@ describe('MealCalculator.summarize', () => {
           calories: 200,
           carbs: 30,
           sugars: 20,
+          fiber: 4,
           protein: 8,
           totalFat: 12,
           saturatedFat: 8,
@@ -455,6 +461,7 @@ describe('MealCalculator.summarize', () => {
           calories: 100 + 100,
           carbs: 15 + 6,
           sugars: 10 + 4,
+          fiber: 2 + 5,
           protein: 4 + 8,
           totalFat: 6 + 4,
           saturatedFat: 4 + 3,
@@ -478,6 +485,7 @@ describe('MealCalculator.summarize', () => {
           calories: 64,
           carbs: 0,
           sugars: 0,
+          fiber: 0,
           protein: 0,
           totalFat: 0,
           saturatedFat: 0,
@@ -502,6 +510,7 @@ describe('MealCalculator.summarize', () => {
           calories: 64 + 60,
           carbs: 0,
           sugars: 0,
+          fiber: 0,
           protein: 0,
           totalFat: 0,
           saturatedFat: 0,
@@ -526,6 +535,7 @@ describe('MealCalculator.summarize', () => {
           calories: 75 + 60,
           carbs: 11.25,
           sugars: 7.5,
+          fiber: 1.5,
           protein: 3,
           totalFat: 4.5,
           saturatedFat: 3,
@@ -549,6 +559,7 @@ describe('MealCalculator.summarize', () => {
           calories: 160,
           carbs: 8,
           sugars: 0,
+          fiber: 4,
           protein: 16,
           totalFat: 4,
           saturatedFat: 0,
@@ -573,6 +584,7 @@ describe('MealCalculator.summarize', () => {
           calories: 160 + 600,
           carbs: 8 + 30,
           sugars: 0,
+          fiber: 4 + 6,
           protein: 16 + 20,
           totalFat: 4 + 40,
           saturatedFat: 0,
@@ -597,6 +609,7 @@ describe('MealCalculator.summarize', () => {
           calories: 160 + 100,
           carbs: 8 + 15,
           sugars: 0 + 10,
+          fiber: 4 + 2,
           protein: 16 + 4,
           totalFat: 4 + 6,
           saturatedFat: 0 + 4,
@@ -675,7 +688,7 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 100,
             carbsPer100: 15,
             proteinPer100: 4,
@@ -699,9 +712,9 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 150,
-            carbsPer100: 13.5,
+            carbsPer100: 13,
             proteinPer100: 10,
             fatPer100: 7,
           },
@@ -722,7 +735,7 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 200,
             carbsPer100: 10,
             proteinPer100: 20,
@@ -746,11 +759,11 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 400,
             carbsPer100: 20,
             proteinPer100: 20,
-            fatPer100: 22.5,
+            fatPer100: 22,
           },
           enteredAmount: '100',
           calculatedAmount: 100,
@@ -769,7 +782,7 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 80,
             carbsPer100: 0,
             proteinPer100: 0,
@@ -793,11 +806,11 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 150,
-            carbsPer100: 12.5,
+            carbsPer100: 12,
             proteinPer100: 12,
-            fatPer100: 5.5,
+            fatPer100: 5,
           },
           enteredAmount: '200',
           calculatedAmount: 200,
@@ -820,9 +833,9 @@ describe('MealCalculator.collapseToOneIngredient', () => {
       expected: {
         ingredients: [{
           adHocIngredient: {
-            name: '',
+            name: 'Collapsed ingredient',
             caloriesPer100: 150,
-            carbsPer100: 13.5,
+            carbsPer100: 13,
             proteinPer100: 10,
             fatPer100: 7,
           },

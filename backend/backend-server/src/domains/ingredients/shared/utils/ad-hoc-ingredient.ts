@@ -32,6 +32,7 @@ export function parseAdHocIngredient(
       parseLastNumber(), // protein
       parseLastNumber(), // carbs
       parseLastNumber(), // calories
+      parseLastNumber(), // fiber
     ]
     .filter(number => number !== undefined)
     .reverse();
@@ -53,6 +54,7 @@ export function parseAdHocIngredient(
     carbsPer100: numbers[1],
     proteinPer100: numbers[2],
     fatPer100: numbers[3],
+    fiberPer100: numbers[4],
   };
 }
 
@@ -74,6 +76,9 @@ export function toAdHocIngredientStr(
   }
   if (ingredient.fatPer100 !== undefined) {
     str += ` ${format(ingredient.fatPer100)}`;
+  }
+  if (ingredient.fiberPer100 !== undefined) {
+    str += ` ${format(ingredient.fiberPer100)}`;
   }
 
   return str;

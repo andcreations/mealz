@@ -98,6 +98,7 @@ export function AIMealScannerAnalyze(props: AIMealScannerAnalyzeProps) {
             carbs: meal.carbs,
             protein: meal.protein,
             fat: meal.fat,
+            fiber: 0,
           },
         };
       });
@@ -134,6 +135,7 @@ export function AIMealScannerAnalyze(props: AIMealScannerAnalyzeProps) {
       carbs: 0,
       protein: 0,
       fat: 0,
+      fiber: 0, // not used
     };
     (state.result?.meals ?? []).forEach((meal) => {
       totals.calories += meal.calories;

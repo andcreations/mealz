@@ -54,6 +54,8 @@ export class IngredientDetailsV1Mapper {
         return FactId.Carbs;
       case FactIdV1.Sugars:
         return FactId.Sugars;
+      case FactIdV1.Fiber:
+        return FactId.Fiber;
       case FactIdV1.Protein:
         return FactId.Protein;
       case FactIdV1.TotalFat:
@@ -143,6 +145,8 @@ export class IngredientDetailsV1Mapper {
         return FactIdV1.Carbs;
       case FactId.Sugars:
         return FactIdV1.Sugars;
+      case FactId.Fiber:
+        return FactIdV1.Fiber;
       case FactId.Protein:
         return FactIdV1.Protein;
       case FactId.TotalFat:

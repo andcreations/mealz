@@ -12,6 +12,7 @@ export enum MacrosSummaryBoxType {
   Carbs = 'carbs',
   Protein = 'protein',
   Fat = 'fat',
+  Fiber = 'fiber',
   Other = 'other',
 }
 
@@ -57,6 +58,7 @@ export function MacrosSummaryBox(props: MacrosSummaryBoxProps) {
       'mealz-color-carbs': isType(MacrosSummaryBoxType.Carbs),
       'mealz-color-protein': isType(MacrosSummaryBoxType.Protein),
       'mealz-color-fat': isType(MacrosSummaryBoxType.Fat),
+      'mealz-color-fiber': isType(MacrosSummaryBoxType.Fiber),
       'mealz-color-other': isType(MacrosSummaryBoxType.Other),
     },
   );
@@ -71,6 +73,8 @@ export function MacrosSummaryBox(props: MacrosSummaryBoxProps) {
         isType(MacrosSummaryBoxType.Protein),
       'mealz-macros-summary-separator-fat':
         isType(MacrosSummaryBoxType.Fat),
+      'mealz-macros-summary-separator-fiber':
+        isType(MacrosSummaryBoxType.Fiber),
     },
   );
 

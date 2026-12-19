@@ -49,6 +49,13 @@ $mealz-macros-summary-box-bg-opacity: 1.0;
   );
 }
 
+.mealz-macros-summary-separator-fiber {
+  background-color: rgba(
+    $mealz-theme-color-fiber-bg,
+    $mealz-macros-summary-box-bg-opacity,
+  );
+}
+
 .mealz-macros-summary-box-amount {
   @include mealz-font-small();
 }

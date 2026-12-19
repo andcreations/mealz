@@ -53,6 +53,13 @@ $mealz-meal-log-separator-bg-opacity: 1.0;
   );
 }
 
+.mealz-meal-log-fact-separator-fiber {
+  background-color: rgba(
+    $mealz-theme-color-fiber-bg,
+    $mealz-meal-log-separator-bg-opacity,
+  );
+}
+
 .mealz-meal-log-facts {
   @include mealz-flex-container();
   @include mealz-flex-horizontal();

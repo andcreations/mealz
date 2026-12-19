@@ -28,7 +28,6 @@ export class MealsNamedGWController {
     private readonly mealsNamedGWService: MealsNamedGWService,
   ) {}
 
-
   @Auth()
   @Roles([UserRole.USER, UserRole.ADMIN])
   @Get('one/:namedMealId')

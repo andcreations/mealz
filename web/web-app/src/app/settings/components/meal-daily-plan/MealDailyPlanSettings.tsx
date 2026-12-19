@@ -156,6 +156,7 @@ export function MealDailyPlanSettings(props: MealDailyPlanSettingsProps) {
             protein: macros.protein,
             carbs: macros.carbs,
             fat: macros.fat,
+            fiber: 0, // not used
           };
         }
         patchState({
@@ -601,6 +602,7 @@ export function MealDailyPlanSettings(props: MealDailyPlanSettingsProps) {
         carbs: 0,
         protein: 0,
         fat: 0,
+        fiber: 0, // not used
       };
       state.meals.forEach(meal => {
         macros.calories += parsePositiveInteger(meal.goals.calories);

@@ -398,6 +398,16 @@ export function MealSummary(props: MealSummaryProps) {
 
       ...createSeparator(),
       ...createFact(
+        summary.total.fiber,
+        'g',
+        'fiber',
+        {
+          nameClassName: 'mealz-color-fiber',
+        },
+      ),      
+
+      ...createSeparator(),
+      ...createFact(
         summary.total.grams,
         'g',
         'grams',

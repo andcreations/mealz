@@ -4,6 +4,7 @@ export const MealSummaryTranslations: Translations = {
   'calories': 'Calories',
   'carbs': 'Carbs',
   'sugars': 'Sugars',
+  'fiber': 'Fiber',
   'protein': 'Protein',
   'grams': 'Grams',
   'fat': 'Fat',

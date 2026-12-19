@@ -13,4 +13,7 @@ export interface GWAdHocIngredient {
 
   // Protein per 100 grams/milliliters
   proteinPer100?: number;
+
+  // Fiber per 100 grams/milliliters
+  fiberPer100?: number;
 }

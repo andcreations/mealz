@@ -12,6 +12,7 @@ import {
   getProteinPer100,
   getFatPer100,
   getFacts,
+  getFiberPer100,
 } from '../../ingredients/utils';
 import { INVALID_AMOUNT } from '../const';
 import {
@@ -98,6 +99,18 @@ export class MealCalculator {
     return undefined;
   }
 
+  public getFiberPer100(
+    ingredient: MealPlannerIngredient,
+  ): number | undefined {
+    if (ingredient.fullIngredient) {
+      return getFiberPer100(ingredient.fullIngredient);
+    }
+    if (ingredient.adHocIngredient) {
+      return ingredient.adHocIngredient.fiberPer100;
+    }
+    return undefined;
+  }
+
   public getMacrosPer100(
     ingredient: MealPlannerIngredient,
   ): Partial<Macros> {
@@ -105,6 +118,7 @@ export class MealCalculator {
       carbs: this.getCarbsPer100(ingredient),
       protein: this.getProteinPer100(ingredient),
       fat: this.getFatPer100(ingredient),
+      fiber: this.getFiberPer100(ingredient),
     };
   }
 
@@ -123,6 +137,7 @@ export class MealCalculator {
       carbs: calculate(amount, macrosPer100.carbs),
       protein: calculate(amount, macrosPer100.protein),
       fat: calculate(amount, macrosPer100.fat),
+      fiber: calculate(amount, macrosPer100.fiber),
     };
   }
 
@@ -249,6 +264,7 @@ export class MealCalculator {
         calories: 0,
         carbs: 0,
         sugars: 0,
+        fiber: 0,
         protein: 0,
         totalFat: 0,
         saturatedFat: 0,
@@ -295,6 +311,12 @@ export class MealCalculator {
             ingredient.adHocIngredient.fatPer100,
           );
         }
+        if (ingredient.adHocIngredient.fiberPer100 !== undefined) {
+          summary.total.fiber += calculateFact(
+            amount,
+            ingredient.adHocIngredient.fiberPer100,
+          );          
+        }
       }
 
       // full ingredient
@@ -307,6 +329,7 @@ export class MealCalculator {
         > = [
           'carbs',
           'sugars',
+          'fiber',
           'protein',
           'totalFat',
           'monounsaturatedFat',
@@ -314,6 +337,9 @@ export class MealCalculator {
           'saturatedFat',
         ];
         optionalFacts.forEach(fact => {
+          if (facts[fact] === undefined) {
+            return;
+          }
           const factValue = calculateFact(amount, facts[fact]);
           summary.total[fact] = (summary.total[fact] || 0) + factValue;
         });

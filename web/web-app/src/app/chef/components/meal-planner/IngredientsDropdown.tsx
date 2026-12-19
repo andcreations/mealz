@@ -63,6 +63,7 @@ export function IngredientsDropdown(props: IngredientsDropdownProps) {
       const fact = getFact(ingredient, factId);
       return (fact ? `${fact.amount.toFixed(0)}` : '0') + unit;
     };
+    const hasFiber = getFact(ingredient, GWFactId.Fiber) != null;
 
     return (
       <div
@@ -96,6 +97,16 @@ export function IngredientsDropdown(props: IngredientsDropdownProps) {
           <div className='mealz-ingredients-dropdown-ingredient-details-fat'>
             { amount(GWFactId.TotalFat, ' g') }
           </div>
+          { hasFiber && (
+            <>
+              <div className='mealz-ingredients-dropdown-ingredient-separator'>
+              ·
+              </div>
+              <div className='mealz-ingredients-dropdown-ingredient-details-fiber'>
+                { amount(GWFactId.Fiber, ' g') }
+              </div>
+            </>
+          )}
           { brand &&
             <>
               <div className='mealz-ingredients-dropdown-ingredient-separator'>

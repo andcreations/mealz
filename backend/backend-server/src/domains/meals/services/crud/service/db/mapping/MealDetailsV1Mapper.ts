@@ -14,7 +14,7 @@ import { AdHocIngredientV1, MealDetailsV1, MealIngredientV1 } from '../types';
 export class MealDetailsV1Mapper {
   private toAdHocIngredientV1(
     adHocIngredient?: AdHocIngredient,
-  ): AdHocIngredientV1 {
+  ): AdHocIngredientV1 | undefined {
     if (!adHocIngredient) {
       return;
     }
@@ -24,6 +24,7 @@ export class MealDetailsV1Mapper {
       carbsPer100: adHocIngredient.carbsPer100,
       proteinPer100: adHocIngredient.proteinPer100,
       fatPer100: adHocIngredient.fatPer100,
+      fiberPer100: adHocIngredient.fiberPer100,
     }
   }
 
@@ -57,7 +58,7 @@ export class MealDetailsV1Mapper {
 
   private fromAdHocIngredientV1(
     adHocIngredientV1?: AdHocIngredientV1,
-  ): AdHocIngredient {
+  ): AdHocIngredient | undefined {
     if (!adHocIngredientV1) {
       return;
     }
@@ -67,6 +68,7 @@ export class MealDetailsV1Mapper {
       carbsPer100: adHocIngredientV1.carbsPer100,
       proteinPer100: adHocIngredientV1.proteinPer100,
       fatPer100: adHocIngredientV1.fatPer100,
+      fiberPer100: adHocIngredientV1.fiberPer100,
     }
   }
 

@@ -4,4 +4,5 @@ export interface AdHocIngredient {
   carbsPer100?: number;
   fatPer100?: number;
   proteinPer100?: number;
+  fiberPer100?: number;
 }

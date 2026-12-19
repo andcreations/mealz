@@ -34,6 +34,7 @@ export class CalculatorService {
         carbs: macros.carbsInGrams,
         protein: macros.proteinInGrams,
         fat: macros.fatInGrams,
+        fiber: 0, // not used
       },
     };
   }

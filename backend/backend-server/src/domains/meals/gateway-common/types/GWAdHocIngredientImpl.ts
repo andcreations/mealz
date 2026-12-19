@@ -44,4 +44,11 @@ export class GWAdHocIngredientImpl implements GWAdHocIngredient {
   @IsOptional()
   @IsProtein()
   public proteinPer100?: number;
+
+  @ApiPropertyOptional({
+    description: 'Fiber per 100 grams/milliliters'
+  })
+  @IsOptional()
+  @IsProtein()
+  public fiberPer100?: number;
 }

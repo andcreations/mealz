@@ -115,6 +115,12 @@ export function MealLog(props: MealLogProps) {
             goals?.fatTo,
           )
         }
+        { renderFact(
+            'fiber',
+            gwMacros.current.fiber,
+            'g',
+          )
+        }
       </>
     );
   };
